@@ -1,0 +1,18 @@
+
+PORTFOLIO AYA EL BAYKAL
+
+Ouvrir index.html dans un navigateur. Garder style.css, script.js, languages.js et assets dans le même dossier.
+Le sélecteur EN / FR change la langue. Le choix est mémorisé si le stockage local est disponible.
+La mise en page s'adapte aux téléphones, tablettes et ordinateurs.
+Aucune vidéo ni dépendance externe pour afficher le site.
+
+Sections
+Home, About, Formations, Compétences, Projets, Certificats, Expérience et Contact.
+
+Personnalisation
+- Modifier les textes dans index.html.
+- Les traductions sont dans languages.js. Mettre à jour les clés si les textes anglais changent.
+- Renseigner profile.email dans script.js pour activer le formulaire de contact.
+- Les quatre certificats ont leurs images et PDF originaux. Cliquer sur une image pour l'agrandir.
+- Le portrait se trouve dans assets/images/aya.png.
+- Pour ajouter un certificat, copier une carte credential dans index.html et adapter ses chemins, son titre et son organisme.
