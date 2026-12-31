@@ -42,9 +42,12 @@
 .skill h3{margin-top:20px}
 .learning-note{margin-top:16px}
 .contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.contact-layout form{display:grid;gap:8px}
-.contact-layout input,.contact-layout textarea{width:100%;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:11px;font:inherit}
-.contact-layout form button{justify-self:start;border:0;margin-top:8px}
+.contact-details{display:grid;gap:12px}
+.contact-card{display:grid;grid-template-columns:1fr auto;gap:3px 14px;align-items:center;padding:17px 19px;border:1px solid var(--line);border-radius:12px;background:var(--bg);transition:border-color .2s,transform .2s}
+.contact-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.contact-card span{font-size:.7rem;letter-spacing:.14em;font-weight:700;color:var(--accent)}
+.contact-card strong{font-size:1rem;overflow-wrap:anywhere}
+.contact-card b{grid-column:2;grid-row:1 / span 2;color:var(--accent);font-size:1.2rem}
 .project-status{font-size:.8rem;color:var(--accent)}
 .cert-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:1150px){

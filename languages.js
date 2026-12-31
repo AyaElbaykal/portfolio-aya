@@ -547,6 +547,22 @@ const translations = {
     "fr": "Entamons une conversation.",
     "en": "Let's start a conversation."
   },
+  "CONTACT PROFESSIONNEL": {
+    "fr": "CONTACT PROFESSIONNEL",
+    "en": "PROFESSIONAL CONTACT"
+  },
+  "Pour une opportunité, un projet ou une collaboration, contactez-moi par e-mail ou par téléphone.": {
+    "fr": "Pour une opportunité, un projet ou une collaboration, contactez-moi par e-mail ou par téléphone.",
+    "en": "For opportunities, projects, or collaborations, contact me by email or phone."
+  },
+  "EMAIL": {
+    "fr": "E-MAIL",
+    "en": "EMAIL"
+  },
+  "TÉLÉPHONE": {
+    "fr": "TÉLÉPHONE",
+    "en": "PHONE"
+  },
   "Send an email ↗": {
     "fr": "Envoyer un e-mail ↗",
     "en": "Send an email ↗"

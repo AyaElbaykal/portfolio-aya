@@ -12,7 +12,7 @@ Home, About, Formations, Compétences, Projets, Certificats, Expérience et Cont
 Personnalisation
 - Modifier les textes dans index.html.
 - Les traductions sont dans languages.js. Mettre à jour les clés si les textes anglais changent.
-- Renseigner profile.email dans script.js pour activer le formulaire de contact.
+- Les coordonnées professionnelles (e-mail et téléphone) sont dans la section Contact de index.html.
 - Les quatre certificats ont leurs images et PDF originaux. Cliquer sur une image pour l'agrandir.
 - Le portrait se trouve dans assets/images/aya.png.
 - Pour ajouter un certificat, copier une carte credential dans index.html et adapter ses chemins, son titre et son organisme.
