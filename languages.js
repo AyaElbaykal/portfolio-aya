@@ -567,6 +567,14 @@ const translations = {
     "fr": "Votre message",
     "en": "Your message"
   },
+  "Subject": {
+    "fr": "Objet",
+    "en": "Subject"
+  },
+  "Send message ↗": {
+    "fr": "Envoyer le message ↗",
+    "en": "Send message ↗"
+  },
   "Prepare email ↗": {
     "fr": "Préparer le message ↗",
     "en": "Prepare email ↗"
