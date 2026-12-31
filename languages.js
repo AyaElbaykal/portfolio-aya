@@ -551,6 +551,10 @@ const translations = {
     "fr": "CONTACT PROFESSIONNEL",
     "en": "PROFESSIONAL CONTACT"
   },
+  "Une idée en tête ?": {
+    "fr": "Une idée en tête ?",
+    "en": "Have an idea in mind?"
+  },
   "Pour une opportunité, un projet ou une collaboration, contactez-moi par e-mail ou par téléphone.": {
     "fr": "Pour une opportunité, un projet ou une collaboration, contactez-moi par e-mail ou par téléphone.",
     "en": "For opportunities, projects, or collaborations, contact me by email or phone."
